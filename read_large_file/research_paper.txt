@@ -1,0 +1,2 @@
+Node.js provides readable streams to read data efficiently.
+Streams help process large files in smaller chunks.

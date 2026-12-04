@@ -1,0 +1,3 @@
+Node.js streams help process large amounts of data.
+Readable streams read data and writable streams write data.
+Transform streams modify data while processing it.

@@ -1,0 +1,3 @@
+Node is a JavaScript runtime.
+Node is used for backend development.
+I am learning Node with streams.
